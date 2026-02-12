@@ -1,0 +1,298 @@
+/* Responsive Breakpoints System */
+
+/* Breakpoint Variables (for reference in comments) */
+/* Mobile: 320px - 767px */
+/* Tablet: 768px - 1023px */
+/* Desktop: 1024px - 1440px */
+/* Large Desktop: 1441px+ */
+
+/* Container Max Widths */
+.container-responsive {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 768px) {
+  .container-responsive {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-responsive {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .container-responsive {
+    max-width: 1440px;
+  }
+}
+
+/* Spacing System - 4px base */
+.spacing-xs { gap: 4px; }
+.spacing-sm { gap: 8px; }
+.spacing-md { gap: 12px; }
+.spacing-lg { gap: 16px; }
+.spacing-xl { gap: 20px; }
+.spacing-2xl { gap: 24px; }
+.spacing-3xl { gap: 32px; }
+.spacing-4xl { gap: 40px; }
+.spacing-5xl { gap: 48px; }
+.spacing-6xl { gap: 64px; }
+
+/* Padding System */
+.padding-page {
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .padding-page {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .padding-page {
+    padding: 24px;
+  }
+}
+
+/* Card Padding */
+.padding-card {
+  padding: 16px;
+}
+
+@media (min-width: 1024px) {
+  .padding-card {
+    padding: 20px;
+  }
+}
+
+/* Section Margin */
+.margin-section {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .margin-section {
+    margin-bottom: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .margin-section {
+    margin-bottom: 32px;
+  }
+}
+
+/* Grid System */
+.grid-responsive-1 {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+
+.grid-responsive-2 {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .grid-responsive-2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-responsive-2 {
+    gap: 24px;
+  }
+}
+
+.grid-responsive-3 {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .grid-responsive-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-responsive-3 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+.grid-responsive-4 {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .grid-responsive-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-responsive-4 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-responsive-4 {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Stats Grid (5 columns for stats) */
+.grid-stats {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .grid-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-stats {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Button Heights */
+.btn-height-sm {
+  height: 32px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.btn-height-md {
+  height: 40px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.btn-height-lg {
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (max-width: 767px) {
+  .btn-height-sm {
+    height: 36px;
+  }
+  
+  .btn-height-md {
+    height: 44px;
+  }
+  
+  .btn-height-lg {
+    height: 48px;
+  }
+}
+
+/* Input Heights */
+.input-height {
+  height: 40px;
+}
+
+@media (max-width: 767px) {
+  .input-height {
+    height: 44px;
+  }
+}
+
+/* Header Heights */
+.header-height {
+  height: 64px;
+}
+
+@media (max-width: 1023px) {
+  .header-height {
+    height: 56px;
+  }
+}
+
+/* Card Styles */
+.card-base {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dark .card-base {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Utility Classes */
+.hide-mobile {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hide-mobile {
+    display: block;
+  }
+}
+
+.hide-tablet {
+  display: block;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hide-tablet {
+    display: none;
+  }
+}
+
+.hide-desktop {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .hide-desktop {
+    display: none;
+  }
+}
+
+.show-mobile-only {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .show-mobile-only {
+    display: none;
+  }
+}

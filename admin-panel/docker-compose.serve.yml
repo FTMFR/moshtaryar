@@ -1,0 +1,9 @@
+# برای استفاده زمانی که dist از قبل بیلد شده (با ./build-docker.sh و npm)
+services:
+  admin-panel:
+    build:
+      context: .
+      dockerfile: Dockerfile.serve
+    ports:
+      - "3333:80"
+    restart: unless-stopped

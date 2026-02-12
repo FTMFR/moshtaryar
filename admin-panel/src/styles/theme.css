@@ -1,0 +1,809 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: "Vazirmatn", system-ui, sans-serif;
+
+  --primary-50: #f0f9ff;
+  --primary-100: #e0f2fe;
+  --primary-200: #bae6fd;
+  --primary-300: #7dd3fc;
+  --primary-400: #38bdf8;
+  --primary-500: #0ea5e9;
+  --primary-600: #0284c7;
+  --primary-700: #0369a1;
+  --primary-800: #075985;
+  --primary-900: #0c4a6e;
+  --primary-950: #082f49;
+
+  /* ----- Brand: Secondary (Orange – energy, sales, CTAs) ----- */
+  --secondary-50: #fff7ed;
+  --secondary-100: #ffedd5;
+  --secondary-200: #fed7aa;
+  --secondary-300: #fdba74;
+  --secondary-400: #fb923c;
+  --secondary-500: #f97316;
+  --secondary-600: #ea580c;
+  --secondary-700: #c2410c;
+  --secondary-800: #9a3412;
+  --secondary-900: #7c2d12;
+  --secondary-950: #431407;
+
+  /* ----- Brand: Accent (Green/Lime – growth, success) ----- */
+  --accent-50: #f7fee7;
+  --accent-100: #ecfccb;
+  --accent-200: #d9f99d;
+  --accent-300: #bef264;
+  --accent-400: #a3e635;
+  --accent-500: #84cc16;
+  --accent-600: #65a30d;
+  --accent-700: #4d7c0f;
+  --accent-800: #3f6212;
+  --accent-900: #365314;
+  --accent-950: #1a2e05;
+
+  /* ----- Neutral: Slate/Gray (UI surfaces, text) ----- */
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+  --gray-950: #020617;
+
+  /* ----- Extended palette (charts, badges, alerts) ----- */
+  --pink-500: #ec4899;
+  --pink-50: #fce7f3;
+  --emerald-500: #10b981;
+  --emerald-50: #d1fae5;
+  --amber-500: #fbbf24;
+  --amber-50: #fef3c7;
+  --teal-500: #14b8a6;
+  --teal-50: #ccfbf1;
+  --violet-500: #8b5cf6;
+  --violet-50: #ede9fe;
+  --rose-500: #f43f5e;
+  --rose-50: #ffe4e6;
+  /* Legacy aliases */
+  --pink-vibrant: var(--pink-500);
+  --pink-light: var(--pink-50);
+  --emerald-vibrant: var(--emerald-500);
+  --emerald-light: var(--emerald-50);
+  --amber-vibrant: var(--amber-500);
+  --amber-light: var(--amber-50);
+  --teal-vibrant: var(--teal-500);
+  --teal-light: var(--teal-50);
+
+  /* ----- Semantic: Status & feedback ----- */
+  --success: #16a34a;
+  --success-bg: #dcfce7;
+  --success-border: #86efac;
+  --success-light: var(--success-bg);
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --warning-border: #fcd34d;
+  --warning-light: var(--warning-bg);
+  --error: #dc2626;
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-light: var(--error-bg);
+  --info: #0284c7;
+  --info-bg: #e0f2fe;
+  --info-border: #7dd3fc;
+  --info-light: var(--info-bg);
+
+  /* ============================================
+     🎨 GRADIENT SYSTEM
+     ============================================ */
+  --gradient-primary: linear-gradient(135deg, #0369a1 0%, #0ea5e9 100%);
+  --gradient-secondary: linear-gradient(135deg, #ea580c 0%, #fb923c 100%);
+  --gradient-accent: linear-gradient(135deg, #65a30d 0%, #a3e635 100%);
+  --gradient-ocean: linear-gradient(
+    135deg,
+    #0c4a6e 0%,
+    #0ea5e9 50%,
+    #38bdf8 100%
+  );
+  --gradient-hero: linear-gradient(
+    135deg,
+    #075985 0%,
+    #0284c7 50%,
+    #0ea5e9 100%
+  );
+  --gradient-warm: linear-gradient(
+    135deg,
+    #c2410c 0%,
+    #f97316 50%,
+    #fb923c 100%
+  );
+  --gradient-growth: linear-gradient(135deg, #4d7c0f 0%, #84cc16 100%);
+  --gradient-sunset: linear-gradient(
+    135deg,
+    #0284c7 0%,
+    #f97316 50%,
+    #84cc16 100%
+  );
+  --gradient-premium: linear-gradient(
+    135deg,
+    #082f49 0%,
+    #0369a1 50%,
+    #ea580c 100%
+  );
+
+  /* ============================================
+     📏 SPACING SYSTEM (8-point grid)
+     ============================================ */
+  --spacing-0: 0;
+  --spacing-1: 0.25rem; /* 4px */
+  --spacing-2: 0.5rem; /* 8px */
+  --spacing-3: 0.75rem; /* 12px */
+  --spacing-4: 1rem; /* 16px */
+  --spacing-5: 1.25rem; /* 20px */
+  --spacing-6: 1.5rem; /* 24px */
+  --spacing-7: 1.75rem; /* 28px */
+  --spacing-8: 2rem; /* 32px */
+  --spacing-10: 2.5rem; /* 40px */
+  --spacing-12: 3rem; /* 48px */
+  --spacing-16: 4rem; /* 64px */
+  --spacing-20: 5rem; /* 80px */
+  --spacing-24: 6rem; /* 96px */
+  --spacing-32: 8rem; /* 128px */
+
+  /* ============================================
+     🔤 TYPOGRAPHY SYSTEM (root 14px – whole UI scales down)
+     ============================================ */
+  --font-size: 14px;
+
+  /* Font Sizes (rem = relative to 14px root) */
+  --text-xs: 0.714rem; /* ~10px */
+  --text-sm: 0.857rem; /* ~12px */
+  --text-base: 1rem; /* 14px */
+  --text-lg: 1.071rem; /* ~15px */
+  --text-xl: 1.143rem; /* ~16px */
+  --text-2xl: 1.286rem; /* ~18px */
+  --text-3xl: 1.5rem; /* ~21px */
+  --text-4xl: 1.714rem; /* ~24px */
+  --text-5xl: 2rem; /* ~28px */
+  --text-6xl: 2.357rem; /* ~33px */
+  --text-7xl: 2.857rem; /* ~40px */
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+
+  /* ============================================
+     🎭 ELEVATION & SHADOWS
+     ============================================ */
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg:
+    0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl:
+    0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+
+  /* Colored Shadows for CTAs - Bold & Eye-catching! */
+  --shadow-primary: 0 20px 40px -10px rgba(2, 132, 199, 0.5);
+  --shadow-secondary: 0 20px 40px -10px rgba(249, 115, 22, 0.5);
+  --shadow-accent: 0 20px 40px -10px rgba(132, 204, 22, 0.5);
+  --shadow-glow-primary: 0 0 40px rgba(14, 165, 233, 0.4);
+  --shadow-glow-secondary: 0 0 40px rgba(249, 115, 22, 0.4);
+  --shadow-glow-accent: 0 0 40px rgba(132, 204, 22, 0.4);
+
+  /* Premium Elevation System - Layered Depth */
+  --elevation-1: 0 2px 4px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --elevation-2: 0 4px 8px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.08);
+  --elevation-3: 0 8px 16px rgba(0, 0, 0, 0.08), 0 4px 8px rgba(0, 0, 0, 0.1);
+  --elevation-4: 0 16px 32px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.12);
+  --elevation-5:
+    0 24px 48px rgba(0, 0, 0, 0.12), 0 12px 24px rgba(0, 0, 0, 0.14);
+
+  /* Premium Brand Shadows - Colored Depth */
+  --shadow-brand-blue:
+    0 10px 30px -5px rgba(30, 58, 138, 0.3),
+    0 5px 15px -3px rgba(30, 58, 138, 0.2);
+  --shadow-brand-orange:
+    0 10px 30px -5px rgba(249, 115, 22, 0.3),
+    0 5px 15px -3px rgba(249, 115, 22, 0.2);
+  --shadow-brand-green:
+    0 10px 30px -5px rgba(16, 185, 129, 0.3),
+    0 5px 15px -3px rgba(16, 185, 129, 0.2);
+
+  /* Inset Depth Effects */
+  --shadow-inset-soft: inset 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-inset-strong: inset 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* ============================================
+     🎨 BORDER SYSTEM – theme-aware (light/dark)
+     ============================================ */
+  --border-1: 1px solid var(--border);
+  --border-2: 2px solid var(--border);
+  --border-3: 3px solid var(--border);
+  --border-4: 4px solid var(--border);
+
+  /* Gradient Borders - Premium Effect */
+  --border-gradient-blue: linear-gradient(
+    135deg,
+    rgba(30, 58, 138, 0.2),
+    rgba(59, 130, 246, 0.4)
+  );
+  --border-gradient-orange: linear-gradient(
+    135deg,
+    rgba(249, 115, 22, 0.2),
+    rgba(234, 88, 12, 0.4)
+  );
+  --border-gradient-green: linear-gradient(
+    135deg,
+    rgba(16, 185, 129, 0.2),
+    rgba(5, 150, 105, 0.4)
+  );
+  --border-gradient-mixed: linear-gradient(
+    135deg,
+    rgba(30, 58, 138, 0.2),
+    rgba(249, 115, 22, 0.3),
+    rgba(16, 185, 129, 0.2)
+  );
+
+  /* Glow Borders */
+  --border-glow-blue:
+    0 0 0 1px rgba(30, 58, 138, 0.2), 0 0 20px rgba(59, 130, 246, 0.3);
+  --border-glow-orange:
+    0 0 0 1px rgba(249, 115, 22, 0.2), 0 0 20px rgba(249, 115, 22, 0.3);
+  --border-glow-green:
+    0 0 0 1px rgba(16, 185, 129, 0.2), 0 0 20px rgba(16, 185, 129, 0.3);
+
+  /* ============================================
+     🔲 BORDER RADIUS
+     ============================================ */
+  --radius-none: 0;
+  --radius-xs: 0.25rem; /* 4px */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 1rem; /* 16px */
+  --radius-xl: 1.25rem; /* 20px */
+  --radius-2xl: 1.75rem; /* 28px */
+  --radius-3xl: 2.5rem; /* 40px */
+  --radius-full: 9999px;
+
+  /* Default radius for components */
+  --radius: 1rem;
+
+  /* ============================================
+     🌞 LIGHT MODE – uniform: white + one gray
+     One background (white), one border, one text, one muted.
+     ============================================ */
+  --light-bg: #ffffff;
+  --light-border: #e5e7eb;
+  --light-text: #374151;
+  --light-text-muted: #6b7280;
+
+  --light-page-bg: var(--light-bg);
+  --light-surface: var(--light-bg);
+  --light-card: var(--light-bg);
+  --light-card-border: var(--light-border);
+  --light-border-strong: var(--light-border);
+  --light-text-muted-soft: var(--light-text-muted);
+  --light-input-bg: var(--light-bg);
+  --light-hover: var(--light-bg);
+  --light-sidebar: var(--light-bg);
+  --light-sidebar-border: var(--light-border);
+  --light-popover: var(--light-bg);
+  --light-popover-border: var(--light-border);
+  --light-scrollbar-track: var(--light-border);
+  --light-scrollbar-thumb: var(--light-text-muted);
+  --light-scrollbar-thumb-hover: var(--light-text);
+  --light-link: var(--light-text);
+  --light-link-hover: var(--light-text);
+  --light-focus-ring: rgba(55, 65, 81, 0.2);
+  --light-overlay: rgba(0, 0, 0, 0.4);
+  --light-surface-elevated: var(--light-bg);
+  --light-surface-overlay: var(--light-bg);
+
+  /* Semantic – all point to the same few tokens */
+  --background: var(--light-bg);
+  --foreground: var(--light-text);
+  --card: var(--light-bg);
+  --card-foreground: var(--light-text);
+  --popover: var(--light-bg);
+  --popover-foreground: var(--light-text);
+  --primary: var(--light-text);
+  --primary-foreground: var(--light-bg);
+  --secondary: var(--light-text-muted);
+  --secondary-foreground: var(--light-bg);
+  --muted: var(--light-bg);
+  --muted-foreground: var(--light-text-muted);
+  --accent: var(--light-text-muted);
+  --accent-foreground: var(--light-bg);
+  --destructive: #991b1b;
+  --destructive-foreground: var(--light-bg);
+  --border: var(--light-border);
+  --input: transparent;
+  --input-background: var(--light-bg);
+  --switch-background: var(--light-border);
+  --ring: var(--light-text);
+  --link: var(--light-text);
+  --link-hover: var(--light-text);
+  --focus-ring: var(--light-focus-ring);
+  --overlay: var(--light-overlay);
+  --surface-elevated: var(--light-bg);
+  --surface-overlay: var(--light-bg);
+  --chart-1: var(--light-text-muted);
+  --chart-2: var(--light-text-muted);
+  --chart-3: var(--light-text-muted);
+  --chart-4: var(--light-text-muted);
+  --chart-5: var(--light-text-muted);
+  --sidebar: var(--light-bg);
+  --sidebar-foreground: var(--light-text);
+  --sidebar-primary: var(--light-text);
+  --sidebar-primary-foreground: var(--light-bg);
+  --sidebar-accent: var(--light-border);
+  --sidebar-accent-foreground: var(--light-text);
+  --sidebar-border: var(--light-border);
+  --sidebar-ring: var(--light-text);
+  --scrollbar-track: var(--light-border);
+  --scrollbar-thumb: var(--light-text-muted);
+  --scrollbar-thumb-hover: var(--light-text);
+}
+
+/* Light mode only: uniform white + one gray – override all stray slate/gray classes */
+html:not(.dark) [data-admin-root],
+html:not(.dark) [data-admin-root] .bg-slate-100,
+html:not(.dark) [data-admin-root] .bg-slate-50,
+html:not(.dark) [data-admin-root] .bg-slate-200,
+html:not(.dark) [data-admin-root] .bg-white {
+  background-color: var(--light-bg) !important;
+}
+html:not(.dark) [data-admin-root] > header,
+html:not(.dark) [data-admin-root] aside {
+  background-color: var(--light-bg) !important;
+}
+/* Two text shades only: primary and muted */
+html:not(.dark) [data-admin-root] .text-slate-900,
+html:not(.dark) [data-admin-root] .text-slate-800,
+html:not(.dark) [data-admin-root] .text-slate-700,
+html:not(.dark) [data-admin-root] .text-slate-600 {
+  color: var(--light-text) !important;
+}
+html:not(.dark) [data-admin-root] .text-slate-500,
+html:not(.dark) [data-admin-root] .text-slate-400 {
+  color: var(--light-text-muted) !important;
+}
+html:not(.dark) [data-admin-root] .border-slate-200,
+html:not(.dark) [data-admin-root] .border-slate-300,
+html:not(.dark) [data-admin-root] .border-slate-400 {
+  border-color: var(--light-border) !important;
+}
+html:not(.dark) [data-admin-root] input::placeholder,
+html:not(.dark) [data-admin-root] textarea::placeholder {
+  color: var(--light-text-muted);
+}
+
+/* Light mode: hover = dark bg + white text and icons (buttons, links, clickable) */
+html:not(.dark) [data-admin-root] button:hover,
+html:not(.dark) [data-admin-root] a:hover,
+html:not(.dark) [data-admin-root] [role="button"]:hover {
+  background-color: var(--light-text) !important;
+  color: white !important;
+}
+html:not(.dark) [data-admin-root] button:hover *,
+html:not(.dark) [data-admin-root] a:hover *,
+html:not(.dark) [data-admin-root] [role="button"]:hover * {
+  color: white !important;
+}
+html:not(.dark) [data-admin-root] button:hover svg,
+html:not(.dark) [data-admin-root] button:hover * svg,
+html:not(.dark) [data-admin-root] a:hover svg,
+html:not(.dark) [data-admin-root] a:hover * svg,
+html:not(.dark) [data-admin-root] [role="button"]:hover svg,
+html:not(.dark) [data-admin-root] [role="button"]:hover * svg {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* Header actions (theme, notif, profile): keep dark text/icons on hover in light mode */
+html:not(.dark) [data-admin-root] > header button:hover,
+html:not(.dark) [data-admin-root] > header button:hover *,
+html:not(.dark) [data-admin-root] > header button:hover svg,
+html:not(.dark) [data-admin-root] > header button:hover * svg {
+  color: var(--light-text) !important;
+  fill: var(--light-text) !important;
+  stroke: var(--light-text) !important;
+}
+html:not(.dark) [data-admin-root] > header button:hover {
+  background-color: rgb(248 250 252) !important;
+}
+/* Keep profile avatar initial white on dark circle */
+html:not(.dark) [data-admin-root] > header button:hover .rounded-full,
+html:not(.dark) [data-admin-root] > header button:hover .rounded-full * {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* ============================================
+   🌙 DARK MODE PALETTE (design tokens)
+   Applied when .dark is on <html> (theme toggle).
+   ============================================ */
+html.dark {
+  color-scheme: dark;
+  --dark-page-bg: #1e293b;
+  --dark-surface: #1e293b;
+  --dark-card: #334155;
+  --dark-card-border: #475569;
+  --dark-border: #475569;
+  --dark-border-strong: #64748b;
+  --dark-text: #f1f5f9;
+  --dark-text-muted: #cbd5e1;
+  --dark-text-muted-soft: #94a3b8;
+  --dark-input-bg: #334155;
+  --dark-hover: rgba(51, 65, 85, 0.4);
+  --dark-sidebar: #334155;
+  --dark-sidebar-border: #475569;
+  --dark-popover: #334155;
+  --dark-popover-border: #475569;
+  --dark-scrollbar-track: #334155;
+  --dark-scrollbar-thumb: #475569;
+  --dark-scrollbar-thumb-hover: #64748b;
+  --dark-link: #7dd3fc;
+  --dark-link-hover: #bae6fd;
+  --dark-focus-ring: rgba(125, 211, 252, 0.3);
+  --dark-overlay: rgba(0, 0, 0, 0.5);
+  --dark-surface-elevated: #334155;
+  --dark-surface-overlay: #334155;
+
+  /* Semantic tokens – dark mode (map to palette) */
+  --background: var(--dark-page-bg);
+  --foreground: var(--dark-text);
+
+  --card: var(--dark-card);
+  --card-foreground: var(--dark-text);
+
+  --popover: var(--dark-popover);
+  --popover-foreground: var(--dark-text);
+
+  --primary: var(--primary-400);
+  --primary-foreground: #020617;
+
+  --secondary: var(--secondary-300);
+  --secondary-foreground: #020617;
+
+  --muted: var(--gray-700);
+  --muted-foreground: var(--dark-text-muted);
+
+  --accent: var(--accent-400);
+  --accent-foreground: #020617;
+
+  --destructive: var(--error);
+  --destructive-foreground: var(--dark-text);
+
+  --border: var(--dark-border);
+  --input: var(--gray-700);
+  --input-background: var(--dark-input-bg);
+  --switch-background: var(--gray-600);
+
+  --ring: var(--primary-400);
+  --link: var(--dark-link);
+  --link-hover: var(--dark-link-hover);
+  --focus-ring: var(--dark-focus-ring);
+  --overlay: var(--dark-overlay);
+  --surface-elevated: var(--dark-surface-elevated);
+  --surface-overlay: var(--dark-surface-overlay);
+
+  /* Chart colors – dark */
+  --chart-1: var(--primary-400);
+  --chart-2: var(--secondary-400);
+  --chart-3: var(--accent-400);
+  --chart-4: var(--teal-vibrant);
+  --chart-5: var(--amber-vibrant);
+
+  /* Sidebar – dark */
+  --sidebar: var(--dark-sidebar);
+  --sidebar-foreground: var(--dark-text);
+  --sidebar-primary: var(--primary-400);
+  --sidebar-primary-foreground: #020617;
+  --sidebar-accent: var(--gray-700);
+  --sidebar-accent-foreground: var(--dark-text);
+  --sidebar-border: var(--dark-sidebar-border);
+  --sidebar-ring: var(--primary-400);
+  --scrollbar-track: var(--dark-scrollbar-track);
+  --scrollbar-thumb: var(--dark-scrollbar-thumb);
+  --scrollbar-thumb-hover: var(--dark-scrollbar-thumb-hover);
+
+  /* Dark mode: stronger elevation shadows so elevated items pop from background */
+  --shadow-elevated-sm: 0 1px 3px rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+  --shadow-elevated-md: 0 4px 6px -1px rgb(0 0 0 / 0.45), 0 2px 4px -2px rgb(0 0 0 / 0.45);
+  --shadow-elevated-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+  --shadow-elevated-xl: 0 20px 25px -5px rgb(0 0 0 / 0.55), 0 8px 10px -6px rgb(0 0 0 / 0.55);
+  --shadow-elevated-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.6);
+}
+
+/* Dark mode: apply stronger shadows and border to elevated elements for contrast */
+html.dark [data-admin-root] [class*="shadow-sm"] {
+  box-shadow: var(--shadow-elevated-sm);
+}
+html.dark [data-admin-root] [class*="shadow-md"] {
+  box-shadow: var(--shadow-elevated-md);
+}
+html.dark [data-admin-root] [class*="shadow-lg"] {
+  box-shadow: var(--shadow-elevated-lg);
+}
+html.dark [data-admin-root] [class*="shadow-xl"] {
+  box-shadow: var(--shadow-elevated-xl);
+}
+html.dark [data-admin-root] [class*="shadow-2xl"] {
+  box-shadow: var(--shadow-elevated-2xl);
+}
+/* Elevated surfaces: subtle border so they don’t blend with background */
+html.dark [data-admin-root] .rounded-xl[class*="shadow-md"],
+html.dark [data-admin-root] .rounded-xl[class*="shadow-lg"],
+html.dark [data-admin-root] .rounded-xl[class*="shadow-xl"],
+html.dark [data-admin-root] .rounded-xl[class*="shadow-2xl"] {
+  border: 1px solid var(--dark-border-strong);
+}
+
+/* Force admin layout surfaces to use semantic tokens when dark – works even if Tailwind dark: is not applied */
+html.dark [data-admin-root] {
+  background-color: var(--background) !important;
+  color: var(--foreground) !important;
+}
+html.dark [data-admin-root] > header {
+  background-color: var(--card) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border);
+}
+html.dark [data-admin-root] aside {
+  background-color: var(--sidebar) !important;
+  color: var(--foreground) !important;
+  border-color: var(--sidebar-border);
+}
+html.dark [data-admin-root] main,
+html.dark [data-admin-root] [class*="flex"][class*="min-h-screen"] {
+  background-color: var(--background) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border);
+}
+html.dark [data-admin-root] .bg-white,
+html.dark [data-admin-root] [class*="bg-white"] {
+  background-color: var(--card) !important;
+}
+html.dark [data-admin-root] .bg-slate-100,
+html.dark [data-admin-root] .bg-slate-50 {
+  background-color: var(--background) !important;
+}
+html.dark [data-admin-root] .bg-slate-200,
+html.dark [data-admin-root] .bg-slate-700,
+html.dark [data-admin-root] .bg-slate-800 {
+  background-color: var(--card) !important;
+}
+html.dark [data-admin-root] .text-slate-900,
+html.dark [data-admin-root] .text-slate-800 {
+  color: var(--foreground) !important;
+}
+html.dark [data-admin-root] .text-slate-600,
+html.dark [data-admin-root] .text-slate-700,
+html.dark [data-admin-root] .text-slate-500 {
+  color: var(--foreground) !important;
+}
+html.dark [data-admin-root] .text-slate-400 {
+  color: var(--dark-text-muted-soft) !important;
+}
+html.dark [data-admin-root] .border-slate-200,
+html.dark [data-admin-root] .border-slate-300,
+html.dark [data-admin-root] .border-slate-600,
+html.dark [data-admin-root] .border-slate-700 {
+  border-color: var(--border) !important;
+}
+html.dark [data-admin-root] input::placeholder,
+html.dark [data-admin-root] textarea::placeholder {
+  color: var(--dark-text-muted-soft);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Base styles (using CSS variables directly to avoid @layer ordering issues) */
+* {
+  border-color: var(--border);
+  outline-color: color-mix(in srgb, var(--ring) 50%, transparent);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family:
+    "Vazirmatn",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Roboto",
+    "Oxygen",
+    "Ubuntu",
+    "Cantarell",
+    sans-serif;
+}
+
+/**
+ * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+ * Tailwind utility classes (e.g. text-sm, text-lg) will override these when used.
+ */
+
+html {
+  font-size: var(--font-size);
+}
+
+h1 {
+  font-size: var(--text-5xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+h4 {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+h5 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-normal);
+}
+
+h6 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-normal);
+}
+
+p {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--leading-relaxed);
+}
+
+label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+}
+
+button {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+}
+
+input,
+textarea,
+select {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--leading-normal);
+}
+
+small {
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--leading-normal);
+}
+
+/* Admin layout: use semantic tokens so theme toggle drives colors */
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: "Vazirmatn", system-ui, sans-serif;
+}
+
+/* Prevent horizontal scroll; layout uses flex/grid and min-w-0 */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* ============================================
+   📜 CUSTOM SCROLLBAR – matches light/dark mode
+   Uses --scrollbar-track / --scrollbar-thumb from theme.
+   ============================================ */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+*::-webkit-scrollbar-corner {
+  background: var(--scrollbar-track);
+}

@@ -1,0 +1,8 @@
+services:
+  admin-panel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3333:80"
+    restart: unless-stopped
