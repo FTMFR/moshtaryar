@@ -4,8 +4,6 @@ FROM node:20-alpine AS build
 
 WORKDIR /app
 
-ENV NODE_ENV=development
-
 RUN npm config set fetch-timeout 120000 && \
     npm config set fetch-retries 5 && \
     npm config set fetch-retry-mintimeout 20000
@@ -16,7 +14,9 @@ RUN --mount=type=cache,target=/root/.npm \
 
 COPY . .
 
-RUN npm ci --no-audit --no-fund && npm run build
+# Install all deps (including devDependencies for build), then build with NODE_ENV=production
+# (fixes "Html outside _document" and useContext null errors during static export)
+RUN npm ci --no-audit --no-fund && NODE_ENV=production npm run build
 
 # ---- Serve ----
 FROM nginx:alpine
