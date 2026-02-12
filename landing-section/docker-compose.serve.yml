@@ -1,0 +1,9 @@
+# برای استفاده زمانی که out از قبل بیلد شده (با ./build-docker.sh و npm)
+services:
+  landing-section:
+    build:
+      context: .
+      dockerfile: Dockerfile.serve
+    ports:
+      - "3334:80"
+    restart: unless-stopped
